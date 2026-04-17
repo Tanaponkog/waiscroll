@@ -1,0 +1,17 @@
+.ds-top-scrollbar {
+    overflow-x: auto;
+    overflow-y: hidden;
+    width: 100%;
+    /* ปรับแต่ง Scrollbar สไตล์พรีเมียมให้เข้ากับเว็บ */
+}
+
+
+.ds-top-scrollbar-inner {
+    height: 1px; /* ต้องการแค่ความกว้างเพื่อสร้าง Scrollbar */
+}
+
+/* ทำให้ wrapper ที่มี class double-scroll เลื่อนได้โดยปริยาย */
+.double-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+}
